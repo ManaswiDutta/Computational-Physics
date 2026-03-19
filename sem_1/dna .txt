@@ -1,0 +1,2 @@
+set parametric
+splot cos(u) , sin (u) , u , sin(v) , cos(v) , v
